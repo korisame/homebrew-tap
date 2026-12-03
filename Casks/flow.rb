@@ -1,6 +1,6 @@
 cask "flow" do
-  version "2.9.0"
-  sha256 "266154938e39776d3fe18eb547c38886e6fd433b2ee477e1924d19236b143105"
+  version "2.10.0"
+  sha256 "7dbec91e25edf4c91f7eecdaa814e871a8ffe0780aa17fa0f5a54606c11a8101"
 
   url "https://github.com/korisame/Flow/releases/download/v#{version}/Flow-#{version}-arm64.dmg"
   name "Flow"
