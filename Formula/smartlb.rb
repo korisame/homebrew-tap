@@ -1,9 +1,9 @@
 class Smartlb < Formula
   desc "Native macOS multi-link load balancer, parallel Byte-Range downloader, and captive portal helper"
   homepage "https://github.com/korisame/smartlb-mac"
-  url "https://github.com/korisame/smartlb-mac/releases/download/v4.1.1/smartlb-v4.1.1-macos-universal.tar.gz"
-  version "4.1.1"
-  sha256 "a1b3a3ca00870e047cf24fc1571e335b94116195cee5ba1af6a08770d8831a4a"
+  url "https://github.com/korisame/smartlb-mac/releases/download/v4.1.2/smartlb-v4.1.2-macos-universal.tar.gz"
+  version "4.1.2"
+  sha256 "86e20b00c7d4480e67c6d2273d9042c7058b2175d8295f5ad0115b93202aaeaf"
   license "MIT"
 
   depends_on :macos
