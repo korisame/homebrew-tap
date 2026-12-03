@@ -1,8 +1,14 @@
 # korisame Homebrew Tap
 
-Official Homebrew tap for [agy-ghost-prompt](https://github.com/korisame/agy-ghost-prompt).
+Official Homebrew tap for macOS tools by [korisame](https://github.com/korisame).
 
-## Install
+## Flow — Offline Voice Dictation for macOS
+
+```bash
+brew install --cask korisame/tap/flow
+```
+
+## agy-ghost-prompt — Ghost Prompt Suggestions for Antigravity
 
 ```bash
 brew install korisame/tap/agy-ghost-prompt
