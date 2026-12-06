@@ -1,15 +1,15 @@
 class Smartlb < Formula
   desc "Native macOS multi-link load balancer, parallel Byte-Range downloader, and captive portal helper"
   homepage "https://github.com/korisame/smartlb-mac"
-  url "https://github.com/korisame/smartlb-mac/releases/download/v4.1.2/smartlb-v4.1.2-macos-universal.tar.gz"
-  version "4.1.2"
-  sha256 "86e20b00c7d4480e67c6d2273d9042c7058b2175d8295f5ad0115b93202aaeaf"
+  url "https://github.com/korisame/smartlb-mac/releases/download/v5.0.0/smartlb-v5.0.0-macos-universal.tar.gz"
+  version "5.0.0"
+  sha256 "20d6a9710d85bdfca9208f453438b10b36b64ec33bb45db94785aa0a59bfd255"
   license "MIT"
 
   depends_on :macos
 
   def install
-    libexec.install "bin", "SmartLB.app", "menubar", "README.md", "LICENSE"
+    libexec.install "bin", "SmartLB.app", "menubar", "extensions", "integrations", "scripts", "README.md", "LICENSE"
     bin.install_symlink libexec/"bin/smartlbctl"
     bin.install_symlink libexec/"bin/smartlb-dl"
     bin.install_symlink libexec/"bin/smartlb-maintenance"
@@ -26,6 +26,6 @@ class Smartlb < Formula
   end
 
   test do
-    assert_match "4.1.0", shell_output("#{bin}/smartlbctl version")
+    assert_match "5.0.0", shell_output("#{bin}/smartlbctl version")
   end
 end
