@@ -24,6 +24,6 @@ class AgyGhostPrompt < Formula
   end
 
   test do
-    assert_match "0.5.1", shell_output("#{bin}/agy-ghost-prompt --version")
+    assert_match "0.5.2", shell_output("#{bin}/agy-ghost-prompt --version")
   end
 end
