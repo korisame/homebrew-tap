@@ -1,9 +1,9 @@
 class AgyGhostPrompt < Formula
   desc "Codex/Claude-style Tab-to-accept ghost follow-up prompts for Google Antigravity on macOS"
   homepage "https://github.com/korisame/agy-ghost-prompt"
-  url "https://github.com/korisame/agy-ghost-prompt/releases/download/v0.6.4/agy-ghost-prompt-v0.6.4-macos-universal.tar.gz"
-  version "0.6.4"
-  sha256 "0fcb972312432de7289c7abbf3720ed762e946dd61bc9d51d38c37df9c90cfac"
+  url "https://github.com/korisame/agy-ghost-prompt/releases/download/v0.6.5/agy-ghost-prompt-v0.6.5-macos-universal.tar.gz"
+  version "0.6.5"
+  sha256 "da385cbd5efea333c54003738d1e64b11283f75486f5dc1ed94aeae02a1b0738"
   license "MIT"
 
   depends_on :macos
@@ -24,6 +24,6 @@ class AgyGhostPrompt < Formula
   end
 
   test do
-    assert_match "0.6.4", shell_output("#{bin}/agy-ghost-prompt --version")
+    assert_match "0.6.5", shell_output("#{bin}/agy-ghost-prompt --version")
   end
 end
